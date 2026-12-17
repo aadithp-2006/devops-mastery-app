@@ -7,7 +7,10 @@ visit_count = 0
 def home():
     global visit_count
     visit_count += 1
-    return f"<h1>Main branch DevOps App</h1><p>Page refresh count: {visit_count}</p>"
+
+
+    return f"<h1>Welcome to my DevOps App</h1><p>Page refresh count: {visit_count}</p>"
+
 
 @app.route('/health')
 def health():
