@@ -1,2 +1,2 @@
 # DevOps Mastery Project
-Basic visit counter application
+Basic visit counter application.
